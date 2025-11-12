@@ -185,7 +185,7 @@ def seed_videos(campaign_id):
     ]
 
     result = db[COLLECTIONS['videos']].insert_many(videos)
-    video_ids = [str(vid) for vid in result.inserted_ids]
+    video_ids = result.inserted_ids  # Keep as ObjectIds, don't convert to string
 
     print(f"✓ Created {len(videos)} videos")
     return video_ids

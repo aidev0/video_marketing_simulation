@@ -1,0 +1,20 @@
+# Backend requirements
+flask
+flask-cors
+numpy
+scikit-learn
+pandas
+
+# AI Model SDKs
+openai
+anthropic
+google-generativeai
+python-dotenv
+
+# Jupyter
+jupyter
+ipykernel
+
+# Video Processing
+ffmpeg-python
+moviepy
